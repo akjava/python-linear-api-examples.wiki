@@ -1,3 +1,8 @@
+## アタッチメントとは？
+Issueに対して、LinkとしてURLを貼ることができます。
+
+attachmentsForURLを使って、URLからリンクを貼っているIssueを探すこともできます。
+
 https://developers.linear.app/docs/graphql/attachments
 
 Linear APIにおけるMetadataを、より詳しく調べた結果
