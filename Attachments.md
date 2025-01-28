@@ -1,6 +1,6 @@
 https://developers.linear.app/docs/graphql/attachments
 
-Linear APIにおけるMetadataを、より詳しく
+Linear APIにおけるMetadataを、より詳しく調べた結果
 ## Metadata
 ### Metadataを取り出すクエリはない。
 https://studio.apollographql.com/public/Linear-API/variant/current/schema/reference/objects/Query
