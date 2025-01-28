@@ -1,0 +1,26 @@
+https://developers.linear.app/docs/graphql/attachments
+
+Linear APIにおけるMetadataを、より詳しく
+## Metadata
+### Metadataを取り出すクエリはない。
+https://studio.apollographql.com/public/Linear-API/variant/current/schema/reference/objects/Query
+
+ここをMetadataで探したがなかった。
+
+### attachmentはfilterでmetadataを選択できない
+https://studio.apollographql.com/public/Linear-API/variant/current/schema/reference/inputs/AttachmentFilter
+
+には、Metadataの項目ないのでエラーになる
+
+## Rich metadata
+リッチメタデータとは？
+Attachment/Linkをクリックするとモーダルダイアログが出ます。
+そこに、表示される内容です。
+
+### title
+ダイアログのタイトルとして表示されます。
+### messages
+- body のみ確認できました。コメントのように縦に表示されます。
+- subject,timestampの表示は確認できず
+### attributes
+指定した名前と値は、名前と値の縦のペアで、横方向にリストされます。
