@@ -5,3 +5,11 @@
 - Documantation :https://linear.app/docs - 公式ドキュメント
 - Github:https://github.com/linear - LinearがGithubで公開してるRepository
 - Community Slack - 
+
+- **Linear**: [自分のIssueを確認](https://linear.app/)
+- **Changelog**: [変更履歴を確認](https://linear.app/changelog)
+
+- **Linear**: [自分のIssueを確認](https://linear.app/)
+  - ログイン後、個人のタスクが表示されます
+- **Changelog**: [変更履歴を確認](https://linear.app/changelog)
+  - 最新のアップデート情報が一覧表示
