@@ -1,0 +1,1 @@
+公式:https://developers.linear.app/docs/guides/how-to-create-new-issues-using-linear.new
