@@ -4,7 +4,7 @@
 - Changelog :https://linear.app/changelog - 変更履歴
 - Documantation :https://linear.app/docs - 公式ドキュメント
 - Github:https://github.com/linear - LinearがGithubで公開してるRepository
-- Community Slack - 
+- Community Slack - Linear Customers が何をしているか見る
 
 - **Linear**: [自分のIssueを確認](https://linear.app/)
 - **Changelog**: [変更履歴を確認](https://linear.app/changelog)
