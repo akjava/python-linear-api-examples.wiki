@@ -1,4 +1,5 @@
-公式:https://developers.linear.app/docs/graphql/working-with-the-graphql-api/pagination
+## 公式
+https://developers.linear.app/docs/graphql/working-with-the-graphql-api/pagination
 ## 表示件数
 - **表示される数はデフォルトで50件**
 - **最大数は250件**
