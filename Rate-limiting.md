@@ -26,4 +26,12 @@ SDKなどのツールを使う場合、デフォルトで必要以上の項目�
 - API key 1,500
 - Oauth 500
 - Unauthenticated 60 (どうやってrequestするか不明)
-### TODO 残り
+### Queries and Mutations
+先程の全体呼び出し回数とは別に、個別に特定のQueryやMutationで呼び出す回数に制限がある。
+### API request complexity limits
+- 複雑なAPIより出しほど、制限がかかるようにもなっている。
+- 独自の計算方法がある。[公式ドキュメント](https://developers.linear.app/docs/graphql/working-with-the-graphql-api/rate-limiting#understanding-query-complexity)を参照
+### Handling rate limited errors
+レートエラーになると、400番台のエラーが返ってるそうだ。
+
+現在このスクリプトはエラーが変えると、そのままレスポンスを出力しています。
