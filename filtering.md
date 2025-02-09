@@ -25,13 +25,13 @@
 
 | GraphQL | Python | 説明                                                                                                                                        |
 |---|---|---|
-| `eqIgnoreCase` | `==` (`.lower()` を使用) | Case insensitive eq (大文字・小文字を区別しない等価比較。Python では `.lower()` などで文字列を小文字に変換してから `==` で比較)                |
-| `neqIgnoreCase` | `!=` (`.lower()` を使用) | Case insensitive neq (大文字・小文字を区別しない非等価比較。Python では `.lower()` などで文字列を小文字に変換してから `!=` で比較)             |
-| `startsWith` | `.startswith()` | Starts with the given value (指定された文字列で始まるかどうかを比較。Python では文字列の `.startswith()` メソッドを使用)                                  |
-| `notStartsWith` | `not .startswith()` | Doesn't start with the given value (指定された文字列で始まらないかどうかを比較。Python では `not string.startswith()` のように否定形を使用)                  |
-| `endsWith` | `.endswith()` | Ends with the given value (指定された文字列で終わるかどうかを比較。Python では文字列の `.endswith()` メソッドを使用)                                    |
-| `notEndsWith` | `not .endswith()` | Doesn't end with the given value (指定された文字列で終わらないかどうかを比較。Python では `not string.endswith()` のように否定形を使用)                     |
-| `contains` | `in` | Contains the given value (指定された文字列を含むかどうかを比較。Python では `in` 演算子を使用)                                                                  |
-| `notContains` | `not in` | Doesn't contain the given value (指定された文字列を含まないかどうかを比較。Python では `not in` 演算子を使用)                                                           |
-| `containsIgnoreCase` | `in` (`.lower()` を使用) | Case insensitive contains (大文字・小文字を区別しない包含比較。Python では `.lower()` などで文字列を小文字に変換してから `in` で比較)                      |
-| `notContainsIgnoreCase` | `not in` (`.lower()` を使用) | Case insensitive notContains (大文字・小文字を区別しない非包含比較。Python では `.lower()` などで文字列を小文字に変換してから `not in` で比較)                   |
+| `eqIgnoreCase` | `==` (`.lower()` を使用) | 大文字・小文字を区別しない等価比較。Python では `.lower()` などで文字列を小文字に変換してから `==` で比較                |
+| `neqIgnoreCase` | `!=` (`.lower()` を使用) | 大文字・小文字を区別しない非等価比較。Python では `.lower()` などで文字列を小文字に変換してから `!=` で比較             |
+| `startsWith` | `.startswith()` | 指定された文字列で始まるかどうかを比較。Python では文字列の `.startswith()` メソッドを使用                                  |
+| `notStartsWith` | `not .startswith()` | 指定された文字列で始まらないかどうかを比較。Python では `not string.startswith()` のように否定形を使用                  |
+| `endsWith` | `.endswith()` | 指定された文字列で終わるかどうかを比較。Python では文字列の `.endswith()` メソッドを使用                                    |
+| `notEndsWith` | `not .endswith()` | 指定された文字列で終わらないかどうかを比較。Python では `not string.endswith()` のように否定形を使用                     |
+| `contains` | `in` | 指定された文字列を含むかどうかを比較。Python では `in` 演算子を使用                                                                  |
+| `notContains` | `not in` | 指定された文字列を含まないかどうかを比較。Python では `not in` 演算子を使用                                                           |
+| `containsIgnoreCase` | `in` (`.lower()` を使用) | 大文字・小文字を区別しない包含比較。Python では `.lower()` などで文字列を小文字に変換してから `in` で比較                      |
+| `notContainsIgnoreCase` | `not in` (`.lower()` を使用) | 大文字・小文字を区別しない非包含比較。Python では `.lower()` などで文字列を小文字に変換してから `not in` で比較                   |
