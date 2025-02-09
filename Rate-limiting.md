@@ -32,6 +32,6 @@ SDKなどのツールを使う場合、デフォルトで必要以上の項目�
 - 複雑なAPIより出しほど、制限がかかるようにもなっている。
 - 独自の計算方法がある。[公式ドキュメント](https://developers.linear.app/docs/graphql/working-with-the-graphql-api/rate-limiting#understanding-query-complexity)を参照
 ### Handling rate limited errors
-レートエラーになると、400番台のエラーが返ってるそうだ。
+レートエラーになると、400番台のエラーが返ってきます。
 
-現在このスクリプトはエラーが変えると、そのままレスポンスを出力しています。
+現在このスクリプトはエラーが返ると、そのままレスポンスを出力しています。
