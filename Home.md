@@ -5,3 +5,4 @@
   - GraphSQLはデータ件数が多い場合、全件取得するには、各ページを順番にリクエストし、データを収集する必要があります。
 - [Filtering](https://github.com/akjava/python-linear-api-examples/wiki/filtering) - フィルター
   - APIは時間あたりの呼び出せる量が決まっている。大量のデータの受信は時間がかかる。
+- [Rate limiting](https://github.com/akjava/python-linear-api-examples/wiki/Rate-limiting) - レート制限について
